@@ -1,2 +1,22 @@
 # AI-Chatbot-Project1
-A Rule-Based AI Chatbot developed in Python for DecodeLabs AI Internship Project 1. The chatbot uses if-else logic to respond to user inputs, handle greetings, provide date and time information, and manage exit commands. This project demonstrates basic AI concepts, decision-making logic, loops, and user interaction.
+# Rule-Based AI Chatbot
+
+## Project Overview
+This project is a Rule-Based AI Chatbot developed in Python as part of DecodeLabs AI Internship Project 1.
+
+## Features
+- Greeting Responses
+- Date and Time Support
+- Exit Commands
+- Continuous Chat Loop
+- If-Else Decision Logic
+
+## Technologies Used
+- Python 3
+- VS Code
+
+## Author
+Kavyansh Saxena
+
+## Internship
+DecodeLabs AI Internship 2026
